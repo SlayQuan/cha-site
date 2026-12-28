@@ -1,0 +1,4454 @@
+{
+  "generated": true,
+  "permission_denied": false,
+  "error": null,
+  "detail": "",
+  "source_table": "cha_raw.chirs_curated_data_2026",
+  "default_geography": "Orange County",
+  "generated_at": "2026-12-28T14:14:12Z",
+  "recent_year": 2019,
+  "thin_fraction": 0.75,
+  "thin_percent": 75,
+  "notes": {
+    "totals": "Counts include every row in the raw file: counties, regions, state totals, and every year, not only the latest year the site shows.",
+    "recent_year": "A recent indicator is one whose newest parsed year is 2019 or later, including a row whose rate is blank.",
+    "thin": "A county or region is thin when it has a numeric or suppressed rate for fewer than 75% of the indicators Pick a place can show.",
+    "numeric_rate": "The numeric-rate share is rows whose rate_percent_num can be read as a number.",
+    "menu": "Pick a place lists every county and region, and a combined county such as Essex/Hamilton once. State totals, the excluding-New York City comparison, and other geography types are not listed. The place report includes every year.",
+    "chapters": "Chapter counts use data/indicator-chapter-map.csv. A title that file does not list is unmapped. The keyword rule is a hint, not a mapping. Leading health issues is split into sub-chapters and subsections so that chapter is not one long list."
+  },
+  "totals": {
+    "rows": 379359,
+    "indicators": 302,
+    "places": 81,
+    "years": 48,
+    "topics": 16,
+    "year_min": 2009,
+    "year_max": 2024
+  },
+  "geography_row_types": [
+    {
+      "geography_row_type": "source_geography",
+      "places": 63,
+      "rows": 317132,
+      "in_site_menu": true,
+      "note": "Listed on Pick a place."
+    },
+    {
+      "geography_row_type": "dsrip_region_average",
+      "places": 17,
+      "rows": 56892,
+      "in_site_menu": true,
+      "note": "Listed on Pick a place."
+    },
+    {
+      "geography_row_type": "state_excluding_nyc_average",
+      "places": 1,
+      "rows": 5332,
+      "in_site_menu": false,
+      "note": "Pick a place does not list state totals or the excluding-New York City comparison."
+    }
+  ],
+  "counties": [
+    {
+      "place": "Orange County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 86.1,
+      "numeric_rate_rows": 4387,
+      "rows": 5096,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Albany County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 84.5,
+      "numeric_rate_rows": 4308,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Allegany County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 63.6,
+      "numeric_rate_rows": 3231,
+      "rows": 5083,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Bronx County",
+      "kind": "county",
+      "indicators": 288,
+      "indicators_latest_2019_or_later": 284,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 91.3,
+      "numeric_rate_rows": 4473,
+      "rows": 4898,
+      "used_indicators": 288,
+      "used_indicator_total": 302,
+      "used_percent": 95.4,
+      "thin": false
+    },
+    {
+      "place": "Broome County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 80.1,
+      "numeric_rate_rows": 4083,
+      "rows": 5097,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Cattaraugus County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 69.3,
+      "numeric_rate_rows": 3527,
+      "rows": 5088,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Cayuga County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 68.5,
+      "numeric_rate_rows": 3483,
+      "rows": 5086,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Chautauqua County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 75.2,
+      "numeric_rate_rows": 3829,
+      "rows": 5094,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Chemung County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 71.3,
+      "numeric_rate_rows": 3628,
+      "rows": 5086,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Chenango County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 63.2,
+      "numeric_rate_rows": 3215,
+      "rows": 5084,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Clinton County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 66.4,
+      "numeric_rate_rows": 3379,
+      "rows": 5087,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Columbia County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 66.0,
+      "numeric_rate_rows": 3365,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Cortland County",
+      "kind": "county",
+      "indicators": 301,
+      "indicators_latest_2019_or_later": 297,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 63.8,
+      "numeric_rate_rows": 3240,
+      "rows": 5075,
+      "used_indicators": 301,
+      "used_indicator_total": 302,
+      "used_percent": 99.7,
+      "thin": false
+    },
+    {
+      "place": "Delaware County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 62.2,
+      "numeric_rate_rows": 3166,
+      "rows": 5088,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Dutchess County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 82.5,
+      "numeric_rate_rows": 4209,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Erie County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 90.1,
+      "numeric_rate_rows": 4597,
+      "rows": 5101,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Essex County",
+      "kind": "county",
+      "indicators": 292,
+      "indicators_latest_2019_or_later": 288,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 58.4,
+      "numeric_rate_rows": 2874,
+      "rows": 4923,
+      "used_indicators": 292,
+      "used_indicator_total": 302,
+      "used_percent": 96.7,
+      "thin": false
+    },
+    {
+      "place": "Essex/Hamilton County",
+      "kind": "county",
+      "indicators": 9,
+      "indicators_latest_2019_or_later": 9,
+      "year_min": 2013,
+      "year_max": 2023,
+      "year_range": "2013–2023",
+      "numeric_rate_percent": 34.0,
+      "numeric_rate_rows": 110,
+      "rows": 324,
+      "used_indicators": 9,
+      "used_indicator_total": 302,
+      "used_percent": 3.0,
+      "thin": true
+    },
+    {
+      "place": "Franklin County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 62.0,
+      "numeric_rate_rows": 3152,
+      "rows": 5081,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Fulton County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 65.2,
+      "numeric_rate_rows": 3315,
+      "rows": 5085,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Genesee County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 65.5,
+      "numeric_rate_rows": 3329,
+      "rows": 5085,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Greene County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 63.1,
+      "numeric_rate_rows": 3218,
+      "rows": 5097,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Hamilton County",
+      "kind": "county",
+      "indicators": 292,
+      "indicators_latest_2019_or_later": 288,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 28.2,
+      "numeric_rate_rows": 1379,
+      "rows": 4890,
+      "used_indicators": 292,
+      "used_indicator_total": 302,
+      "used_percent": 96.7,
+      "thin": false
+    },
+    {
+      "place": "Hamilton/Essex County",
+      "kind": "county",
+      "indicators": 9,
+      "indicators_latest_2019_or_later": 9,
+      "year_min": 2013,
+      "year_max": 2023,
+      "year_range": "2013–2023",
+      "numeric_rate_percent": 34.0,
+      "numeric_rate_rows": 110,
+      "rows": 324,
+      "used_indicators": 9,
+      "used_indicator_total": 302,
+      "used_percent": 3.0,
+      "thin": true
+    },
+    {
+      "place": "Herkimer County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 66.4,
+      "numeric_rate_rows": 3377,
+      "rows": 5088,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Jefferson County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 73.3,
+      "numeric_rate_rows": 3732,
+      "rows": 5088,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Kings County",
+      "kind": "county",
+      "indicators": 288,
+      "indicators_latest_2019_or_later": 284,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 93.1,
+      "numeric_rate_rows": 4559,
+      "rows": 4899,
+      "used_indicators": 288,
+      "used_indicator_total": 302,
+      "used_percent": 95.4,
+      "thin": false
+    },
+    {
+      "place": "Lewis County",
+      "kind": "county",
+      "indicators": 300,
+      "indicators_latest_2019_or_later": 296,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 55.3,
+      "numeric_rate_rows": 2791,
+      "rows": 5045,
+      "used_indicators": 300,
+      "used_indicator_total": 302,
+      "used_percent": 99.3,
+      "thin": false
+    },
+    {
+      "place": "Lewis/St. Lawrence County",
+      "kind": "county",
+      "indicators": 2,
+      "indicators_latest_2019_or_later": 2,
+      "year_min": 2013,
+      "year_max": 2022,
+      "year_range": "2013–2022",
+      "numeric_rate_percent": 16.7,
+      "numeric_rate_rows": 12,
+      "rows": 72,
+      "used_indicators": 2,
+      "used_indicator_total": 302,
+      "used_percent": 0.7,
+      "thin": true
+    },
+    {
+      "place": "Livingston County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 66.1,
+      "numeric_rate_rows": 3363,
+      "rows": 5086,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Madison County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 67.0,
+      "numeric_rate_rows": 3406,
+      "rows": 5086,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Monroe County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 89.0,
+      "numeric_rate_rows": 4542,
+      "rows": 5102,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Montgomery County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 65.5,
+      "numeric_rate_rows": 3325,
+      "rows": 5080,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Nassau County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 91.5,
+      "numeric_rate_rows": 4667,
+      "rows": 5102,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "New York County",
+      "kind": "county",
+      "indicators": 288,
+      "indicators_latest_2019_or_later": 284,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 91.6,
+      "numeric_rate_rows": 4486,
+      "rows": 4899,
+      "used_indicators": 288,
+      "used_indicator_total": 302,
+      "used_percent": 95.4,
+      "thin": false
+    },
+    {
+      "place": "Niagara County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 80.5,
+      "numeric_rate_rows": 4106,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Oneida County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 82.0,
+      "numeric_rate_rows": 4179,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Onondaga County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 86.4,
+      "numeric_rate_rows": 4403,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Ontario County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 73.5,
+      "numeric_rate_rows": 3741,
+      "rows": 5088,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Orleans County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 61.8,
+      "numeric_rate_rows": 3141,
+      "rows": 5086,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Oswego County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 74.5,
+      "numeric_rate_rows": 3792,
+      "rows": 5089,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Otsego County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 64.3,
+      "numeric_rate_rows": 3279,
+      "rows": 5096,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Putnam County",
+      "kind": "county",
+      "indicators": 301,
+      "indicators_latest_2019_or_later": 297,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 70.3,
+      "numeric_rate_rows": 3573,
+      "rows": 5085,
+      "used_indicators": 301,
+      "used_indicator_total": 302,
+      "used_percent": 99.7,
+      "thin": false
+    },
+    {
+      "place": "Queens County",
+      "kind": "county",
+      "indicators": 288,
+      "indicators_latest_2019_or_later": 284,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 92.8,
+      "numeric_rate_rows": 4547,
+      "rows": 4898,
+      "used_indicators": 288,
+      "used_indicator_total": 302,
+      "used_percent": 95.4,
+      "thin": false
+    },
+    {
+      "place": "Rensselaer County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 78.8,
+      "numeric_rate_rows": 4016,
+      "rows": 5098,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Richmond County",
+      "kind": "county",
+      "indicators": 288,
+      "indicators_latest_2019_or_later": 284,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 86.8,
+      "numeric_rate_rows": 4250,
+      "rows": 4899,
+      "used_indicators": 288,
+      "used_indicator_total": 302,
+      "used_percent": 95.4,
+      "thin": false
+    },
+    {
+      "place": "Rockland County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 84.1,
+      "numeric_rate_rows": 4283,
+      "rows": 5094,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Saratoga County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 79.9,
+      "numeric_rate_rows": 4075,
+      "rows": 5099,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Schenectady County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 78.8,
+      "numeric_rate_rows": 4011,
+      "rows": 5092,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Schoharie County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 55.6,
+      "numeric_rate_rows": 2826,
+      "rows": 5086,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Schuyler County",
+      "kind": "county",
+      "indicators": 299,
+      "indicators_latest_2019_or_later": 295,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 48.9,
+      "numeric_rate_rows": 2461,
+      "rows": 5033,
+      "used_indicators": 299,
+      "used_indicator_total": 302,
+      "used_percent": 99.0,
+      "thin": false
+    },
+    {
+      "place": "Schuyler/Yates County",
+      "kind": "county",
+      "indicators": 2,
+      "indicators_latest_2019_or_later": 2,
+      "year_min": 2013,
+      "year_max": 2022,
+      "year_range": "2013–2022",
+      "numeric_rate_percent": 0.0,
+      "numeric_rate_rows": 0,
+      "rows": 72,
+      "used_indicators": 2,
+      "used_indicator_total": 302,
+      "used_percent": 0.7,
+      "thin": true
+    },
+    {
+      "place": "Seneca County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 58.5,
+      "numeric_rate_rows": 2976,
+      "rows": 5090,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "St. Lawrence County",
+      "kind": "county",
+      "indicators": 300,
+      "indicators_latest_2019_or_later": 296,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 73.2,
+      "numeric_rate_rows": 3702,
+      "rows": 5058,
+      "used_indicators": 300,
+      "used_indicator_total": 302,
+      "used_percent": 99.3,
+      "thin": false
+    },
+    {
+      "place": "St. Lawrence/Lewis County",
+      "kind": "county",
+      "indicators": 2,
+      "indicators_latest_2019_or_later": 2,
+      "year_min": 2013,
+      "year_max": 2022,
+      "year_range": "2013–2022",
+      "numeric_rate_percent": 16.7,
+      "numeric_rate_rows": 12,
+      "rows": 72,
+      "used_indicators": 2,
+      "used_indicator_total": 302,
+      "used_percent": 0.7,
+      "thin": true
+    },
+    {
+      "place": "Steuben County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 71.8,
+      "numeric_rate_rows": 3657,
+      "rows": 5092,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Suffolk County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 91.8,
+      "numeric_rate_rows": 4685,
+      "rows": 5101,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Sullivan County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 70.4,
+      "numeric_rate_rows": 3580,
+      "rows": 5087,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Tioga County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 62.9,
+      "numeric_rate_rows": 3194,
+      "rows": 5078,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Tompkins County",
+      "kind": "county",
+      "indicators": 301,
+      "indicators_latest_2019_or_later": 297,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 69.4,
+      "numeric_rate_rows": 3528,
+      "rows": 5085,
+      "used_indicators": 301,
+      "used_indicator_total": 302,
+      "used_percent": 99.7,
+      "thin": false
+    },
+    {
+      "place": "Ulster County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 78.7,
+      "numeric_rate_rows": 4009,
+      "rows": 5092,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Warren County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 66.9,
+      "numeric_rate_rows": 3402,
+      "rows": 5082,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Washington County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 66.6,
+      "numeric_rate_rows": 3384,
+      "rows": 5081,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Wayne County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 72.4,
+      "numeric_rate_rows": 3683,
+      "rows": 5088,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Westchester County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 90.6,
+      "numeric_rate_rows": 4622,
+      "rows": 5102,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Wyoming County",
+      "kind": "county",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 60.3,
+      "numeric_rate_rows": 3070,
+      "rows": 5093,
+      "used_indicators": 302,
+      "used_indicator_total": 302,
+      "used_percent": 100.0,
+      "thin": false
+    },
+    {
+      "place": "Yates County",
+      "kind": "county",
+      "indicators": 300,
+      "indicators_latest_2019_or_later": 296,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 53.6,
+      "numeric_rate_rows": 2706,
+      "rows": 5046,
+      "used_indicators": 300,
+      "used_indicator_total": 302,
+      "used_percent": 99.3,
+      "thin": false
+    },
+    {
+      "place": "Yates/Schuyler County",
+      "kind": "county",
+      "indicators": 2,
+      "indicators_latest_2019_or_later": 2,
+      "year_min": 2013,
+      "year_max": 2022,
+      "year_range": "2013–2022",
+      "numeric_rate_percent": 0.0,
+      "numeric_rate_rows": 0,
+      "rows": 72,
+      "used_indicators": 2,
+      "used_indicator_total": 302,
+      "used_percent": 0.7,
+      "thin": true
+    },
+    {
+      "place": "Capital Region",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 86.1,
+      "numeric_rate_rows": 4400,
+      "rows": 5110,
+      "used_indicators": 284,
+      "used_indicator_total": 302,
+      "used_percent": 94.0,
+      "thin": false
+    },
+    {
+      "place": "Central NY",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 88.1,
+      "numeric_rate_rows": 4492,
+      "rows": 5099,
+      "used_indicators": 289,
+      "used_indicator_total": 302,
+      "used_percent": 95.7,
+      "thin": false
+    },
+    {
+      "place": "Finger Lakes",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 91.4,
+      "numeric_rate_rows": 4672,
+      "rows": 5114,
+      "used_indicators": 294,
+      "used_indicator_total": 302,
+      "used_percent": 97.4,
+      "thin": false
+    },
+    {
+      "place": "Long Island",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 92.7,
+      "numeric_rate_rows": 4728,
+      "rows": 5102,
+      "used_indicators": 292,
+      "used_indicator_total": 302,
+      "used_percent": 96.7,
+      "thin": false
+    },
+    {
+      "place": "Mid-Hudson",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 92.0,
+      "numeric_rate_rows": 4693,
+      "rows": 5102,
+      "used_indicators": 292,
+      "used_indicator_total": 302,
+      "used_percent": 96.7,
+      "thin": false
+    },
+    {
+      "place": "Mohawk Valley",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 83.5,
+      "numeric_rate_rows": 4268,
+      "rows": 5111,
+      "used_indicators": 286,
+      "used_indicator_total": 302,
+      "used_percent": 94.7,
+      "thin": false
+    },
+    {
+      "place": "New York City",
+      "kind": "region",
+      "indicators": 288,
+      "indicators_latest_2019_or_later": 284,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 94.6,
+      "numeric_rate_rows": 4633,
+      "rows": 4900,
+      "used_indicators": 280,
+      "used_indicator_total": 302,
+      "used_percent": 92.7,
+      "thin": false
+    },
+    {
+      "place": "North Country",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 74.6,
+      "numeric_rate_rows": 3811,
+      "rows": 5107,
+      "used_indicators": 267,
+      "used_indicator_total": 302,
+      "used_percent": 88.4,
+      "thin": false
+    },
+    {
+      "place": "Southern Tier",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 82.5,
+      "numeric_rate_rows": 4213,
+      "rows": 5109,
+      "used_indicators": 283,
+      "used_indicator_total": 302,
+      "used_percent": 93.7,
+      "thin": false
+    },
+    {
+      "place": "Tug Hill Seaway",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 74.2,
+      "numeric_rate_rows": 3784,
+      "rows": 5100,
+      "used_indicators": 259,
+      "used_indicator_total": 302,
+      "used_percent": 85.8,
+      "thin": false
+    },
+    {
+      "place": "Western NY",
+      "kind": "region",
+      "indicators": 302,
+      "indicators_latest_2019_or_later": 298,
+      "year_min": 2009,
+      "year_max": 2024,
+      "year_range": "2009–2024",
+      "numeric_rate_percent": 91.6,
+      "numeric_rate_rows": 4674,
+      "rows": 5102,
+      "used_indicators": 294,
+      "used_indicator_total": 302,
+      "used_percent": 97.4,
+      "thin": false
+    }
+  ],
+  "thin_count": 6,
+  "thin_places": [
+    "Essex/Hamilton County",
+    "Hamilton/Essex County",
+    "Lewis/St. Lawrence County",
+    "Schuyler/Yates County",
+    "St. Lawrence/Lewis County",
+    "Yates/Schuyler County"
+  ],
+  "site_vs_csv": {
+    "menu_places": 66,
+    "menu_place_names": [
+      "Albany County",
+      "Allegany County",
+      "Bronx County",
+      "Broome County",
+      "Capital Region",
+      "Cattaraugus County",
+      "Cayuga County",
+      "Chautauqua County",
+      "Chemung County",
+      "Chenango County",
+      "Clinton County",
+      "Columbia County",
+      "Cortland County",
+      "Delaware County",
+      "Dutchess County",
+      "Erie County",
+      "Essex County",
+      "Essex/Hamilton County",
+      "Franklin County",
+      "Fulton County",
+      "Genesee County",
+      "Greene County",
+      "Hamilton County",
+      "Herkimer County",
+      "Jefferson County",
+      "Kings County",
+      "Lewis County",
+      "Lewis/St. Lawrence County",
+      "Livingston County",
+      "Madison County",
+      "Monroe County",
+      "Montgomery County",
+      "Nassau County",
+      "New York County",
+      "Niagara County",
+      "Oneida County",
+      "Onondaga County",
+      "Ontario County",
+      "Orange County",
+      "Orleans County",
+      "Oswego County",
+      "Otsego County",
+      "Putnam County",
+      "Queens County",
+      "Rensselaer County",
+      "Richmond County",
+      "Rockland County",
+      "Saratoga County",
+      "Schenectady County",
+      "Schoharie County",
+      "Schuyler County",
+      "Schuyler/Yates County",
+      "Seneca County",
+      "St. Lawrence County",
+      "Steuben County",
+      "Suffolk County",
+      "Sullivan County",
+      "Tioga County",
+      "Tompkins County",
+      "Ulster County",
+      "Warren County",
+      "Washington County",
+      "Wayne County",
+      "Westchester County",
+      "Wyoming County",
+      "Yates County"
+    ],
+    "all_places": 81,
+    "omitted_places": [
+      {
+        "place": "Central NY",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Finger Lakes",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Long Island",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Mid-Hudson",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Mohawk Valley",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "New York City",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "New York State",
+        "geography_row_type": "source_geography",
+        "kind": "state",
+        "reason": "State total. Pick a place does not list it."
+      },
+      {
+        "place": "New York State (excluding NYC)",
+        "geography_row_type": "state_excluding_nyc_average",
+        "kind": "comparison",
+        "reason": "State comparison. Pick a place does not list it."
+      },
+      {
+        "place": "North Country",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Southern Tier",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Tug Hill Seaway",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      },
+      {
+        "place": "Western NY",
+        "geography_row_type": "dsrip_region_average",
+        "kind": "region",
+        "reason": "Not listed on Pick a place."
+      }
+    ],
+    "default_listed_without_rows": false,
+    "indicators_shown": 302,
+    "indicators_all": 302,
+    "missing_by_topic": [
+      {
+        "topic_area": "Cancer Indicators",
+        "indicators": 39,
+        "shown": 39,
+        "missing": 0
+      },
+      {
+        "topic_area": "Cardiovascular Disease Indicators",
+        "indicators": 41,
+        "shown": 41,
+        "missing": 0
+      },
+      {
+        "topic_area": "Child and Adolescent Health Indicators",
+        "indicators": 16,
+        "shown": 16,
+        "missing": 0
+      },
+      {
+        "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+        "indicators": 12,
+        "shown": 12,
+        "missing": 0
+      },
+      {
+        "topic_area": "Communicable Disease Indicators",
+        "indicators": 13,
+        "shown": 13,
+        "missing": 0
+      },
+      {
+        "topic_area": "Family Planning/Natality Indicators",
+        "indicators": 13,
+        "shown": 13,
+        "missing": 0
+      },
+      {
+        "topic_area": "Health Status and Social Determinants of Health",
+        "indicators": 41,
+        "shown": 41,
+        "missing": 0
+      },
+      {
+        "topic_area": "HIV/AIDS and STI Indicators",
+        "indicators": 16,
+        "shown": 16,
+        "missing": 0
+      },
+      {
+        "topic_area": "Injury Indicators",
+        "indicators": 37,
+        "shown": 37,
+        "missing": 0
+      },
+      {
+        "topic_area": "Maternal and Infant Health Indicators",
+        "indicators": 34,
+        "shown": 34,
+        "missing": 0
+      },
+      {
+        "topic_area": "Obesity and Related Indicators",
+        "indicators": 11,
+        "shown": 11,
+        "missing": 0
+      },
+      {
+        "topic_area": "Occupational Health Indicators",
+        "indicators": 6,
+        "shown": 6,
+        "missing": 0
+      },
+      {
+        "topic_area": "Oral Health Indicators",
+        "indicators": 7,
+        "shown": 7,
+        "missing": 0
+      },
+      {
+        "topic_area": "Respiratory Disease Indicators",
+        "indicators": 16,
+        "shown": 16,
+        "missing": 0
+      }
+    ],
+    "missing_indicators": [],
+    "trend": {
+      "indicators": 302,
+      "median_years": 18.0,
+      "min_years": 2,
+      "max_years": 19,
+      "buckets": [
+        {
+          "label": "1 year",
+          "indicators": 0
+        },
+        {
+          "label": "2–5 years",
+          "indicators": 6
+        },
+        {
+          "label": "6–10 years",
+          "indicators": 41
+        },
+        {
+          "label": "11 or more years",
+          "indicators": 255
+        }
+      ],
+      "per_indicator": [
+        {
+          "indicator": "Incidence of malignant mesothelioma per 100,000 persons aged 15 years and older",
+          "topic_area": "Occupational Health Indicators",
+          "years": 19,
+          "year_min": 2013,
+          "year_max": 2023,
+          "year_range": "2013–2023"
+        },
+        {
+          "indicator": "Oral cavity and pharynx cancer mortality per 100,000 - Aged 45-74 years",
+          "topic_area": "Oral Health Indicators",
+          "years": 19,
+          "year_min": 2013,
+          "year_max": 2023,
+          "year_range": "2013–2023"
+        },
+        {
+          "indicator": "Acute hepatitis B incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted AIDS mortality rate per 100,000",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted all cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted all cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted asthma mortality rate per 100,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted cardiovascular disease mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted cerebrovascular disease (stroke) mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted cervix uteri cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted cervix uteri cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted chronic lower respiratory disease mortality rate per 100,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted cirrhosis mortality rate per 100,000",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted colon and rectum cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted colon and rectum cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted congestive heart failure mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted coronary heart disease mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted diabetes mortality rate per 100,000",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted diseases of the heart mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted female breast cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted female breast cancer late stage incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted female breast cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted heart attack mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted homicide mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted lung and bronchus cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted lung and bronchus cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted melanoma cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted motor vehicle injury mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted newly diagnosed HIV case rate per 100,000",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted non-motor vehicle injury mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted oral cavity and pharynx cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted oral cavity and pharynx cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted ovarian cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted ovarian cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted prostate cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted prostate cancer late stage incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted prostate cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Age-adjusted suicide mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted total mortality rate per 100,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted unintentional injury mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "AIDS mortality rate per 100,000",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Alcohol related motor vehicle injuries and deaths per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "All cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "All cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Asthma mortality rate per 100,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Birth rate per 1,000 population",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cardiovascular disease mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cardiovascular disease premature death (aged 35-64 years) rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cardiovascular disease pretransport mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cerebrovascular disease (stroke) mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cerebrovascular disease (stroke) premature death (aged 35-64 years) rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cerebrovascular disease (stroke) pretransport mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cervix uteri cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Cervix uteri cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Chlamydia case rate per 100,000 females - Aged 15-19 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chlamydia case rate per 100,000 females - Aged 15-44 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chlamydia case rate per 100,000 females - Aged 20-24 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chlamydia case rate per 100,000 males - Aged 15-19 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chlamydia case rate per 100,000 males - Aged 15-44 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chlamydia case rate per 100,000 males - Aged 20-24 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chronic Hepatitis C cases per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Chronic lower respiratory disease mortality rate per 100,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Cirrhosis mortality rate per 100,000",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Colon and rectum cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Colon and rectum cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Congestive heart failure mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Congestive heart failure premature death (aged 35-64 years) rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Congestive heart failure pretransport mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Coronary heart disease mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Coronary heart disease premature death (aged 35-64 years) rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Coronary heart disease pretransport mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Diabetes mortality rate per 100,000",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Diseases of the heart mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Diseases of the heart premature death (aged 35-64 years) mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Diseases of the heart pretransport mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "E. coli Shiga Toxin incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Early syphilis case rate per 100,000",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Elevated blood lead levels (greater than or equal to 10 micrograms per deciliter) per 100,000 employed persons aged 16 years and older",
+          "topic_area": "Occupational Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Female breast cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Female breast cancer late stage incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Female breast cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Fertility rate per 1,000 females - Aged 15-44 years",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Gonorrhea case rate per 100,000 - Aged 15-19 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Gonorrhea case rate per 100,000 females - Aged 15-44 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Gonorrhea case rate per 100,000 males - Aged 15-44 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Haemophilus influenza incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Heart attack mortality rate per 100,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Hepatitis A incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Homicide mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Incidence of confirmed high blood lead level (10 micrograms or higher per deciliter) - rate per 1,000 tested children aged <72 months",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Lung and bronchus cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Lung and bronchus cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Maternal mortality rate per 100,000 live births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Melanoma cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Meningococcal incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 1,000 live births - Fetal death (20 weeks gestation or more)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 1,000 live births - Infant (<1 year)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 1,000 live births - Neonatal (<28 days)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 1,000 live births - Perinatal (20 weeks gestation - <28 days of life)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 1,000 live births - Perinatal (28 weeks gestation - <7 days of life)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 1,000 live births - Post-neonatal (1 month to 1 year)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 100,000 - Aged 1-4 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 100,000 - Aged 10-14 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 100,000 - Aged 15-19 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 100,000 - Aged 5-14 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mortality rate per 100,000 - Aged 5-9 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Motor vehicle injury mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Mumps incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Newly diagnosed HIV case rate per 100,000",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Non-motor vehicle injury mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Oral cavity and pharynx cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Oral cavity and pharynx cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Ovarian cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Ovarian cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Percentage low birthweight (<2.5 kg) births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage low birthweight (<2.5kg) singleton births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births delivered by cesarean section",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births that were first births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births that were multiple births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births to out-of-wedlock mothers",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births to teens - Aged 15-17 years",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births to teens - Aged 15-19 years",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births to women aged 25 years and older without a high school education",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births to women aged 35 years and older",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births with a 5 minute APGAR <6",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births with adequate prenatal care",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births with early (1st trimester) prenatal care",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of births with late (3rd trimester) or no prenatal care",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of infants fed any breast milk in delivery hospital",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of infants fed exclusively breast milk in delivery hospital",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of live births conceived within 18 months of a previous live birth",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of low-risk births delivered by cesarean section",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of Medicaid enrollees (aged 2-20 years) who had at least one dental visit within the last year",
+          "topic_area": "Oral Health Indicators",
+          "years": 18,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of Medicaid enrollees (aged 2-20 years) with at least one preventive dental visit within the last year",
+          "topic_area": "Oral Health Indicators",
+          "years": 18,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of Medicaid enrollees with at least one dental visit within the last year",
+          "topic_area": "Oral Health Indicators",
+          "years": 18,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of Medicaid enrollees with at least one preventive dental visit within the last year",
+          "topic_area": "Oral Health Indicators",
+          "years": 18,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of premature births with 32 - <37 weeks gestation",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of premature births with <32 weeks gestation",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of premature births with <37 weeks gestation",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage premature deaths (aged less than 75 years)",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage very low birthweight (<1.5 kg) births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage very low birthweight (<1.5kg) singleton births",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Pertussis incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Pregnancy rate per 1,000 (all pregnancies/female population aged 15-44 years)",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Prostate cancer incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Prostate cancer late stage incidence rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Prostate cancer mortality rate per 100,000",
+          "topic_area": "Cancer Indicators",
+          "years": 18,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Salmonella incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Shigella incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Suicide mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Suicide mortality rate per 100,000 - Aged 15-19 years",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen fertility rate per 1,000 (births to mothers aged 10-14 years/female population aged 10-14 years)",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen fertility rate per 1,000 (births to mothers aged 15-17 years/female population aged 15-17 years)",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen fertility rate per 1,000 (births to mothers aged 15-19 years/female population aged 15-19 years)",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen fertility rate per 1,000 (births to mothers aged 18-19 years/female population aged 18-19 years)",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen pregnancy rate per 1,000 females aged 15-19 years",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen pregnancy rate per 1,000 females aged 18-19 years",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Teen pregnancy rate per 1,000 females aged <18 years",
+          "topic_area": "Family Planning/Natality Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Total mortality rate per 100,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Tuberculosis incidence per 100,000",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Unintentional injury mortality rate per 100,000",
+          "topic_area": "Injury Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Work-related hospitalizations per 100,000 employed persons aged 16 years and older",
+          "topic_area": "Occupational Health Indicators",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Years of potential life lost per 100,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 18,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Age-adjusted assault hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted asthma hospitalization rate per 10,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted cardiovascular disease hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted cerebrovascular disease (stroke) hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted chronic kidney disease emergency department visit rate per 10,000 (any diagnosis)",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted chronic kidney disease hospitalization rate per 10,000 (any diagnosis)",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted chronic lower respiratory disease hospitalization rate per 10,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted cirrhosis hospitalization rate per 10,000",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted coronary heart disease hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted diabetes hospitalization rate per 10,000 (any diagnosis)",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted diabetes hospitalization rate per 10,000 (primary diagnosis)",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted diseases of the heart hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted falls hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted heart attack hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted poisoning hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted self-inflicted injury hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted total emergency department visit rate per 10,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted total hospitalization rate per 10,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted traumatic brain injury hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Age-adjusted unintentional injury hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Assault hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 0-17 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 0-4 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 15-24 years",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 25-44 years",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 45-64 years",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 5-14 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 5-64 years",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Asthma hospitalization rate per 10,000 - Aged 65 years or older",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Cardiovascular disease hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Cerebrovascular disease (stroke) hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Chronic kidney disease emergency department visit rate per 10,000 (any diagnosis)",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Chronic kidney disease hospitalization rate per 10,000 (any diagnosis)",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Chronic lower respiratory disease hospitalization rate per 10,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Cirrhosis hospitalization rate per 10,000",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Coronary heart disease hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Diabetes hospitalization rate per 10,000 (any diagnosis)",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Diabetes hospitalization rate per 10,000 (primary diagnosis)",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Diseases of the heart hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged 10-14 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged 15-24 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged 25-64 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged 65-74 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged 75-84 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged 85 years and older",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Falls hospitalization rate per 10,000 - Aged <10 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Gastroenteritis hospitalization rate per 10,000 - Aged 0-4 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Heart attack hospitalization rate per 10,000",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Otitis media hospitalization rate per 10,000 - Aged 0-4 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Pelvic inflammatory disease (PID) hospitalization rate per 10,000 females - Aged 15-44 years",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Pneumonia hospitalization rate per 10,000 - Aged 0-4 years",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Pneumonia/flu hospitalization rate per 10,000 - Aged 65 years and older",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Poisoning hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Self-inflicted injury hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Self-inflicted injury hospitalization rate per 10,000 - Aged 15-19 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Total emergency department visit rate per 10,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Total hospitalization rate per 10,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Traumatic brain injury hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Unintentional injury hospitalization rate per 10,000",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Unintentional injury hospitalization rate per 10,000 - Aged 10-14 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Unintentional injury hospitalization rate per 10,000 - Aged 15-24 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Unintentional injury hospitalization rate per 10,000 - Aged 25-64 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Unintentional injury hospitalization rate per 10,000 - Aged 65 years and older",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Unintentional injury hospitalization rate per 10,000 - Aged <10 years",
+          "topic_area": "Injury Indicators",
+          "years": 17,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Caries outpatient visit rate per 10,000 - Aged 3-5 years",
+          "topic_area": "Oral Health Indicators",
+          "years": 16,
+          "year_min": 2016,
+          "year_max": 2024,
+          "year_range": "2016–2024"
+        },
+        {
+          "indicator": "Diabetes short-term complications hospitalization rate per 10,000 - Aged 6-17 Years",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 16,
+          "year_min": 2016,
+          "year_max": 2024,
+          "year_range": "2016–2024"
+        },
+        {
+          "indicator": "Hypertension without heart failure emergency department visit rate per 10,000 (any diagnosis) - Aged 18 years and older",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 16,
+          "year_min": 2016,
+          "year_max": 2024,
+          "year_range": "2016–2024"
+        },
+        {
+          "indicator": "Hypertension without heart failure emergency department visit rate per 10,000 - Aged 18 years and older",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 16,
+          "year_min": 2016,
+          "year_max": 2024,
+          "year_range": "2016–2024"
+        },
+        {
+          "indicator": "Hypertension without heart failure hospitalization rate per 10,000 (any diagnosis) - Aged 18 years and older",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 16,
+          "year_min": 2016,
+          "year_max": 2024,
+          "year_range": "2016–2024"
+        },
+        {
+          "indicator": "Potentially preventable diabetes short-term complications hospitalization rate per 10,000 - Aged 18 years and older",
+          "topic_area": "Cirrhosis, Diabetes, and Kidney Indicators",
+          "years": 16,
+          "year_min": 2016,
+          "year_max": 2024,
+          "year_range": "2016–2024"
+        },
+        {
+          "indicator": "Asbestosis hospitalization rate per 100,000 - Aged 15 years and older",
+          "topic_area": "Occupational Health Indicators",
+          "years": 15,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of population aged 65 years and older",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 15,
+          "year_min": 2010,
+          "year_max": 2024,
+          "year_range": "2010–2024"
+        },
+        {
+          "indicator": "Pneumoconiosis hospitalization rate per 100,000 - Aged 15 years and older",
+          "topic_area": "Occupational Health Indicators",
+          "years": 15,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Total population",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 15,
+          "year_min": 2010,
+          "year_max": 2024,
+          "year_range": "2010–2024"
+        },
+        {
+          "indicator": "Potentially preventable heart failure hospitalization rate per 10,000 - Aged 18 years and older",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 14,
+          "year_min": 2017,
+          "year_max": 2024,
+          "year_range": "2017–2024"
+        },
+        {
+          "indicator": "Potentially preventable hypertension hospitalization rate per 10,000 - Aged 18 years and older",
+          "topic_area": "Cardiovascular Disease Indicators",
+          "years": 14,
+          "year_min": 2017,
+          "year_max": 2024,
+          "year_range": "2017–2024"
+        },
+        {
+          "indicator": "Percentage obese (95th percentile or higher ) - Students (with weight status information in SWSCRS) in elementary school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage obese (95th percentile or higher ) - Students (with weight status information in SWSCRS) in middle and high school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage obese (95th percentile or higher) - Students (with weight status information in SWSCRS) in elementary, middle and high school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC who were pre-pregnancy obese (BMI 30 or higher)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 12,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC who were pre-pregnancy overweight but not obese (BMI 25 to less than 30)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 12,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC who were pre-pregnancy underweight (BMI less than 18.5)",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 12,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC with early (1st trimester) prenatal care",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 12,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC with gestational diabetes",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 12,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage overweight but not obese (85th-<95th percentile) - Students (with weight status information in SWSCRS) in elementary school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage overweight but not obese (85th-<95th percentile) - Students (with weight status information in SWSCRS) in elementary, middle and high school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage overweight but not obese (85th-<95th percentile) - Students (with weight status information in SWSCRS) in middle and high school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage overweight or obese (85th percentile or higher) - Students (with weight status information in SWSCRS) in elementary school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage overweight or obese (85th percentile or higher) - Students (with weight status information in SWSCRS) in elementary, middle and high school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Percentage overweight or obese (85th percentile or higher) - Students (with weight status information in SWSCRS) in middle and high school",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 12,
+          "year_min": 2011,
+          "year_max": 2023,
+          "year_range": "2011–2023"
+        },
+        {
+          "indicator": "Age-adjusted percentage of fee-for-service Medicare enrollees that had an annual flu vaccination",
+          "topic_area": "Communicable Disease Indicators",
+          "years": 10,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Annual median household income in US dollars",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Fatal work-related injuries per 100,000 employed persons aged 16 years and older",
+          "topic_area": "Occupational Health Indicators",
+          "years": 10,
+          "year_min": 2011,
+          "year_max": 2020,
+          "year_range": "2011–2020"
+        },
+        {
+          "indicator": "Index crime rate per 100,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Number of dentists per 100,000 population",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2013,
+          "year_max": 2022,
+          "year_range": "2013–2022"
+        },
+        {
+          "indicator": "Number of primary care physicians per 100,000 population",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2012,
+          "year_max": 2021,
+          "year_range": "2012–2021"
+        },
+        {
+          "indicator": "Percentage of children (aged 2-20 years) with at least one dental visit in government sponsored insurance programs",
+          "topic_area": "Oral Health Indicators",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of children (aged 2-4 years) enrolled in WIC watching TV 2 hours or less per day",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 10,
+          "year_min": 2009,
+          "year_max": 2022,
+          "year_range": "2009–2022"
+        },
+        {
+          "indicator": "Percentage of children aged <18 years below poverty",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of children with a lead screening - aged 18-35 months",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 10,
+          "year_min": 2011,
+          "year_max": 2020,
+          "year_range": "2011–2020"
+        },
+        {
+          "indicator": "Percentage of children with a lead screening - aged 9-17 months",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 10,
+          "year_min": 2011,
+          "year_max": 2020,
+          "year_range": "2011–2020"
+        },
+        {
+          "indicator": "Percentage of children with at least two lead screenings by 36 months",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 10,
+          "year_min": 2011,
+          "year_max": 2020,
+          "year_range": "2011–2020"
+        },
+        {
+          "indicator": "Percentage of high school students who dropped out",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of high school students who graduated",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of labor force unemployed",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of population in poverty",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2015,
+          "year_max": 2024,
+          "year_range": "2015–2024"
+        },
+        {
+          "indicator": "Percentage of sexually active young women (aged 16-24) with at least one chlamydia test in Medicaid program",
+          "topic_area": "HIV/AIDS and STI Indicators",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of WIC infants breastfeeding at least 6 months",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 10,
+          "year_min": 2009,
+          "year_max": 2022,
+          "year_range": "2009–2022"
+        },
+        {
+          "indicator": "Percentage of women (aged 50-74 years) who had a mammogram",
+          "topic_area": "Cancer Indicators",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Potentially avoidable antibiotic prescribing rates per 100 outpatient acute upper respiratory infection visits in Medicaid population - Aged 18-64 years",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 10,
+          "year_min": 2010,
+          "year_max": 2019,
+          "year_range": "2010–2019"
+        },
+        {
+          "indicator": "Violent crime rate per 100,000",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 10,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of adults aged 18-64 years with health insurance",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 9,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage of children aged <19 years with health insurance",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 9,
+          "year_min": 2014,
+          "year_max": 2023,
+          "year_range": "2014–2023"
+        },
+        {
+          "indicator": "Percentage obese (95th percentile or higher) children (aged 2-4 years) in WIC",
+          "topic_area": "Obesity and Related Indicators",
+          "years": 8,
+          "year_min": 2009,
+          "year_max": 2016,
+          "year_range": "2009–2016"
+        },
+        {
+          "indicator": "Percentage of enrolled students eligible for free/reduced priced lunch",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 8,
+          "year_min": 2015,
+          "year_max": 2022,
+          "year_range": "2015–2022"
+        },
+        {
+          "indicator": "Monthly median gross rent",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of children under 18 years old with disability",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of households receiving Food Stamp/SNAP benefits in the past 12 months",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of population aged 25 years and older with at least some college",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of population aged 25 years and older with less than a high school degree",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of population aged 5 years and older who speak English very well or English only",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of population who lived in a different residence one year ago",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of population with disability",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of population with Medicaid/means-tested public coverage",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Percentage of renter occupied units in which gross rent is 30% or more of household income",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 7,
+          "year_min": 2014,
+          "year_max": 2022,
+          "year_range": "2014–2022"
+        },
+        {
+          "indicator": "Mean travel time in minutes to work",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 6,
+          "year_min": 2015,
+          "year_max": 2022,
+          "year_range": "2015–2022"
+        },
+        {
+          "indicator": "Percentage of children aged 3 to 4 years old who enrolled in schools among population aged 3 to 4 years old",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 6,
+          "year_min": 2015,
+          "year_max": 2022,
+          "year_range": "2015–2022"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC with gestational weight gain greater than ideal",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 6,
+          "year_min": 2014,
+          "year_max": 2017,
+          "year_range": "2014–2017"
+        },
+        {
+          "indicator": "Percentage of pregnant women in WIC with hypertension during pregnancy",
+          "topic_area": "Maternal and Infant Health Indicators",
+          "years": 6,
+          "year_min": 2014,
+          "year_max": 2017,
+          "year_range": "2014–2017"
+        },
+        {
+          "indicator": "Percentage of work population who drove alone (car, truck, and van)",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 6,
+          "year_min": 2015,
+          "year_max": 2022,
+          "year_range": "2015–2022"
+        },
+        {
+          "indicator": "Percentage of work population who used public transportation (excluding taxicab)",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 6,
+          "year_min": 2015,
+          "year_max": 2022,
+          "year_range": "2015–2022"
+        },
+        {
+          "indicator": "Incidence of confirmed high blood lead level (5 micrograms or higher per deciliter) - rate per 1,000 tested children aged <72 months",
+          "topic_area": "Child and Adolescent Health Indicators",
+          "years": 5,
+          "year_min": 2019,
+          "year_max": 2023,
+          "year_range": "2019–2023"
+        },
+        {
+          "indicator": "Age-adjusted covid-19 mortality rate per 100,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 4,
+          "year_min": 2020,
+          "year_max": 2023,
+          "year_range": "2020–2023"
+        },
+        {
+          "indicator": "COVID-19 mortality rate per 100,000",
+          "topic_area": "Respiratory Disease Indicators",
+          "years": 4,
+          "year_min": 2020,
+          "year_max": 2023,
+          "year_range": "2020–2023"
+        },
+        {
+          "indicator": "Number of mental health providers per 100,000 population",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 2,
+          "year_min": 2022,
+          "year_max": 2024,
+          "year_range": "2022–2024"
+        },
+        {
+          "indicator": "Percentage of disconnected youths",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 2,
+          "year_min": 2019,
+          "year_max": 2021,
+          "year_range": "2019–2021"
+        },
+        {
+          "indicator": "Percentage of population with low income and low access to supermarket or large grocery store",
+          "topic_area": "Health Status and Social Determinants of Health",
+          "years": 2,
+          "year_min": 2010,
+          "year_max": 2015,
+          "year_range": "2010–2015"
+        }
+      ]
+    }
+  },
+  "chapters": [
+    {
+      "chapter": "05-demographics",
+      "title": "Demographics",
+      "indicators": 6,
+      "also_cited": 0
+    },
+    {
+      "chapter": "06-mortality",
+      "title": "Mortality",
+      "indicators": 4,
+      "also_cited": 18
+    },
+    {
+      "chapter": "07-sdoh",
+      "title": "Social determinants of health",
+      "indicators": 33,
+      "also_cited": 0
+    },
+    {
+      "chapter": "08-leading-health-issues",
+      "title": "Leading health issues",
+      "indicators": 210,
+      "also_cited": 0
+    },
+    {
+      "chapter": "09-health-behaviors",
+      "title": "Health behaviors",
+      "indicators": 49,
+      "also_cited": 0
+    }
+  ],
+  "lhi_subchapters": [
+    {
+      "id": "cancer",
+      "title": "Cancer",
+      "indicators": 39,
+      "subsections": [
+        {
+          "title": "Incidence",
+          "indicators": 16
+        },
+        {
+          "title": "Late-stage incidence",
+          "indicators": 4
+        },
+        {
+          "title": "Mortality",
+          "indicators": 19
+        }
+      ]
+    },
+    {
+      "id": "cardiovascular-disease",
+      "title": "Cardiovascular disease",
+      "indicators": 37,
+      "subsections": [
+        {
+          "title": "Overall cardiovascular disease",
+          "indicators": 6
+        },
+        {
+          "title": "Heart disease",
+          "indicators": 16
+        },
+        {
+          "title": "Stroke",
+          "indicators": 6
+        },
+        {
+          "title": "Heart failure and hypertension",
+          "indicators": 9
+        }
+      ]
+    },
+    {
+      "id": "maternal-infant-child-health",
+      "title": "Maternal, infant, and child health",
+      "indicators": 55,
+      "subsections": [
+        {
+          "title": "Fertility and pregnancy",
+          "indicators": 17
+        },
+        {
+          "title": "Prenatal care",
+          "indicators": 4
+        },
+        {
+          "title": "Maternal conditions",
+          "indicators": 6
+        },
+        {
+          "title": "Delivery",
+          "indicators": 2
+        },
+        {
+          "title": "Birth outcomes",
+          "indicators": 8
+        },
+        {
+          "title": "Infant feeding",
+          "indicators": 3
+        },
+        {
+          "title": "Mortality",
+          "indicators": 7
+        },
+        {
+          "title": "Child and adolescent health",
+          "indicators": 8
+        }
+      ]
+    },
+    {
+      "id": "respiratory-disease",
+      "title": "Respiratory disease",
+      "indicators": 21,
+      "subsections": [
+        {
+          "title": "Asthma",
+          "indicators": 2
+        },
+        {
+          "title": "Asthma hospitalizations by age",
+          "indicators": 8
+        },
+        {
+          "title": "Asthma mortality",
+          "indicators": 2
+        },
+        {
+          "title": "Chronic lower respiratory disease",
+          "indicators": 4
+        },
+        {
+          "title": "Pneumonia, influenza, and COVID-19",
+          "indicators": 5
+        }
+      ]
+    },
+    {
+      "id": "diabetes-metabolic-chronic",
+      "title": "Diabetes and metabolic disease",
+      "indicators": 27,
+      "subsections": [
+        {
+          "title": "Diabetes mortality",
+          "indicators": 2
+        },
+        {
+          "title": "Diabetes hospitalizations",
+          "indicators": 4
+        },
+        {
+          "title": "Diabetes complications",
+          "indicators": 2
+        },
+        {
+          "title": "Childhood weight",
+          "indicators": 11
+        },
+        {
+          "title": "Cirrhosis",
+          "indicators": 4
+        },
+        {
+          "title": "Chronic kidney disease",
+          "indicators": 4
+        }
+      ]
+    },
+    {
+      "id": "infectious-diseases-stis",
+      "title": "Infectious diseases and STIs",
+      "indicators": 27,
+      "subsections": [
+        {
+          "title": "HIV/AIDS",
+          "indicators": 4
+        },
+        {
+          "title": "Chlamydia",
+          "indicators": 6
+        },
+        {
+          "title": "Gonorrhea",
+          "indicators": 3
+        },
+        {
+          "title": "Syphilis",
+          "indicators": 1
+        },
+        {
+          "title": "Other STI outcomes",
+          "indicators": 1
+        },
+        {
+          "title": "Screening",
+          "indicators": 1
+        },
+        {
+          "title": "Hepatitis",
+          "indicators": 3
+        },
+        {
+          "title": "Enteric infections",
+          "indicators": 3
+        },
+        {
+          "title": "Vaccine-preventable diseases",
+          "indicators": 3
+        },
+        {
+          "title": "Tuberculosis",
+          "indicators": 1
+        },
+        {
+          "title": "Antibiotic use",
+          "indicators": 1
+        }
+      ]
+    },
+    {
+      "id": "occupational-health",
+      "title": "Occupational health",
+      "indicators": 4,
+      "subsections": [
+        {
+          "title": "Occupational lung disease",
+          "indicators": 3
+        },
+        {
+          "title": "Lead",
+          "indicators": 1
+        }
+      ]
+    }
+  ],
+  "chapter_error": "",
+  "unmapped": [],
+  "title_check": {
+    "available": true,
+    "geography": "Orange County",
+    "scope": "default county",
+    "published_titles": 285,
+    "csv_titles": 302,
+    "mismatches": [],
+    "published_not_in_csv": [],
+    "csv_not_published": [
+      "Acute hepatitis B incidence per 100,000",
+      "Age-adjusted total emergency department visit rate per 10,000",
+      "Annual median household income in US dollars",
+      "Chlamydia case rate per 100,000 females - Aged 15-19 years",
+      "Chlamydia case rate per 100,000 females - Aged 15-44 years",
+      "Chlamydia case rate per 100,000 females - Aged 20-24 years",
+      "Incidence of malignant mesothelioma per 100,000 persons aged 15 years and older",
+      "Maternal mortality rate per 100,000 live births",
+      "Meningococcal incidence per 100,000",
+      "Monthly median gross rent",
+      "Mumps incidence per 100,000",
+      "Otitis media hospitalization rate per 10,000 - Aged 0-4 years",
+      "Suicide mortality rate per 100,000 - Aged 15-19 years",
+      "Teen fertility rate per 1,000 (births to mothers aged 10-14 years/female population aged 10-14 years)",
+      "Total emergency department visit rate per 10,000",
+      "Total population",
+      "Years of potential life lost per 100,000"
+    ]
+  },
+  "quality": {
+    "numeric_rate_percent_num": 282993,
+    "blank_rate_percent_num": 96366,
+    "non_numeric_rate_percent_num": 0,
+    "blank_rate_percent": 62377,
+    "non_numeric_rate_percent": 4788,
+    "suppressed_rate_rows": 29005,
+    "suppressed_note_rows": 0,
+    "footnote_note_rows": 282282,
+    "note_counts": {
+      "suppressed": {
+        "rows": 0,
+        "distinct": 0
+      },
+      "footnote": {
+        "rows": 282282,
+        "distinct": 59
+      }
+    },
+    "notes": [
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.",
+        "rows": 69167
+      },
+      {
+        "kind": "footnote",
+        "note": "Simple average of county rates/percentages within DSRIP region",
+        "rows": 56533
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used.",
+        "rows": 38115
+      },
+      {
+        "kind": "footnote",
+        "note": "*: The rate/percentage is unstable or unreliable. The 2018 population estimates are also used to calculate 2019 and 2020rates.",
+        "rows": 28342
+      },
+      {
+        "kind": "footnote",
+        "note": "s: Data do not meet reporting criteria.",
+        "rows": 19461
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. Starting with the 2023 dashboard update, the definition has been revised to include 24 more diagnosis fie",
+        "rows": 19160
+      },
+      {
+        "kind": "footnote",
+        "note": "*: The rate/percentage is unstable or unreliable.",
+        "rows": 9167
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. The SPARCS data do not include visits/discharges by people who sought care from hospitals outside of New",
+        "rows": 5934
+      },
+      {
+        "kind": "footnote",
+        "note": "s: Data do not meet reporting criteria.The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used.",
+        "rows": 5291
+      },
+      {
+        "kind": "footnote",
+        "note": "Simple average of DSRIP region averages, excluding New York City",
+        "rows": 5116
+      },
+      {
+        "kind": "footnote",
+        "note": "*: The rate/percentage is unstable or unreliable. The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used.",
+        "rows": 3218
+      },
+      {
+        "kind": "footnote",
+        "note": "NA: Data not available. The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used.",
+        "rows": 2914
+      },
+      {
+        "kind": "footnote",
+        "note": "s: Data do not meet reporting criteria.The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. Starting with the 2023 dashboard update, the definition has been r",
+        "rows": 2306
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. Starting with 2020 dashboard update, the definition was revised to exclude heart failure. Thus, the estim",
+        "rows": 1972
+      },
+      {
+        "kind": "footnote",
+        "note": "NA: Data not available. The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. Starting with the 2023 dashboard update, the definition has been revised to inclu",
+        "rows": 1426
+      },
+      {
+        "kind": "footnote",
+        "note": "*: The rate/percentage is unstable or unreliable. The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. Starting with the 2023 dashboard update, the definition",
+        "rows": 1350
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.New York State adapted FBI's expanded definition of rape in 2015. Data for 2015-and-forward should not be compared with data for 2014-and-prior.",
+        "rows": 1231
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.Hepatitis C case counts represent chronic hepatitis C cases obtained at the time they were counted in the NYS Department of Health Communicable Disease Annual Repor",
+        "rows": 1055
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.For year 2016-and-forward data, ICD-10-CM codes were used. Starting with 2020 dashboard update, the definition was revised to exclude heart failure. Thus the estima",
+        "rows": 989
+      },
+      {
+        "kind": "footnote",
+        "note": "s: Data do not meet reporting criteria.The 2018 population estimates are also used to calculate 2019 and 2020rates.",
+        "rows": 938
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020 rates.",
+        "rows": 884
+      },
+      {
+        "kind": "footnote",
+        "note": "The 2018 population estimates are also used to calculate 2019 and 2020rates.Caries outpatient visit data for 2016 and later includes data from additional facility types and is not comparable to caries outpatient visit data published in prev",
+        "rows": 879
+      },
+      {
+        "kind": "footnote",
+        "note": "s: Data do not meet reporting criteria.For year 2016-and-forward data, ICD-10-CM codes were used. The SPARCS data do not include visits/discharges by people who sought care from hospitals outside of New York State, which may lower numbers a",
+        "rows": 828
+      },
+      {
+        "kind": "footnote",
+        "note": "For year 2016-and-forward data, ICD-10-CM codes were used. The SPARCS data do not include visits/discharges by people who sought care from hospitals outside of New York State, which may lower numbers and rates for some counties, especially",
+        "rows": 758
+      },
+      {
+        "kind": "footnote",
+        "note": "Rates were based on provider county.",
+        "rows": 630
+      }
+    ],
+    "notes_error": "",
+    "reversed_geographies": [
+      {
+        "places": [
+          "Essex/Hamilton County",
+          "Hamilton/Essex County"
+        ],
+        "parts": [
+          "essex",
+          "hamilton"
+        ]
+      },
+      {
+        "places": [
+          "Lewis/St. Lawrence County",
+          "St. Lawrence/Lewis County"
+        ],
+        "parts": [
+          "lewis",
+          "st. lawrence"
+        ]
+      },
+      {
+        "places": [
+          "Schuyler/Yates County",
+          "Yates/Schuyler County"
+        ],
+        "parts": [
+          "schuyler",
+          "yates"
+        ]
+      }
+    ]
+  }
+}
